@@ -1,5 +1,8 @@
 # AvioWeave Pets
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 Domesticated companion and working animals for browser flight sims: cats and dogs by breed, humane society context, and K-9 units.
 
 Part of the [AvioWeave](https://github.com/avioweave) family.
