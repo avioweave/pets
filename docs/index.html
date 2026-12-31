@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Pets demo</title>
+<meta name="description" content="Procedural three.js household pets for browser flight sims -- Pembroke Welsh Corgi, Pit Bull/Labrador mix shelter rescue, German Shepherd K-9 unit, Domestic Shorthair and Siamese cats -- with idle and walk animation.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AvioWeave Pets">
+<meta property="og:description" content="Procedural three.js pets: three dog breeds (one a shelter rescue mix, one a K-9 working breed) and two cat breeds, each with idle/walk animation.">
+<meta property="og:url" content="https://avioweave.github.io/pets/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="demo.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }</script>
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+</head>
+<body>
+<header>
+  <h1>AvioWeave Pets <small>demo</small></h1>
+  <p class="lede">Household companion and working pets, procedurally built. Drag to orbit, scroll to zoom.
+    <a href="https://github.com/avioweave/pets#readme">How it's built</a></p>
+</header>
+<main>
+  <figure class="view" id="view">
+    <canvas id="scene" tabindex="0" aria-label="3D view of the selected pet"></canvas>
+    <p class="nogl" hidden>This browser can't draw 3D (no WebGL 2), so the pet can't be shown.</p>
+    <output id="stats" class="stats"></output>
+  </figure>
+  <aside class="side">
+    <fieldset>
+      <legend>Pet</legend>
+      <div class="grid" id="petGrid"></div>
+      <label>Animation <select id="mode"></select></label>
+    </fieldset>
+    <fieldset>
+      <legend>About this pet</legend>
+      <dl class="info" id="info"></dl>
+    </fieldset>
+  </aside>
+</main>
+<footer>
+  Part of the <a href="https://github.com/avioweave">AvioWeave</a> family. Dog/cat breed builders share one
+  diagonal-trot walk gait. MIT licensed.
+</footer>
+<script type="module" src="demo.js"></script>
+</body>
+</html>

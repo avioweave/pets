@@ -1,0 +1,37 @@
+{
+  "name": "@avioweave/pets",
+  "version": "0.1.0",
+  "description": "AvioWeave Pets: procedural three.js companion and working animals for browser flight sims -- Pembroke Welsh Corgi, Pit Bull/Labrador mix shelter rescue, German Shepherd K-9 unit, Domestic Shorthair and Siamese cats -- each with idle plus a walk cycle. Part of the AvioWeave family.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser-demo.mjs"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "devDependencies": {
+    "three": "^0.170.0"
+  },
+  "keywords": [
+    "avioweave", "three", "threejs", "procedural", "pets", "dogs", "cats",
+    "animals", "flight-simulator", "shelter", "k9"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "homepage": "https://avioweave.github.io/pets/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/pets.git"
+  }
+}
