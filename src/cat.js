@@ -20,6 +20,22 @@ export const CAT_PRESETS = {
     legLen: 0.12, legRad: 0.02, tailLen: 0.3, eyeColor: 0x3f7fd6,
     gaitHz: 2.4, context: 'companion',
   },
+  'maine-coon': {
+    // Maine Coon: one of the largest domestic breeds -- long, heavy-boned body, long bushy tail, brown tabby
+    // coat, and distinctive ear tufts at the tip. Chosen for a visibly larger, fluffier build than the shorthair.
+    bodyColor: 0x7a5a38, stripeColor: 0x3f2e1c, bellyColor: 0xdcc6a0,
+    bodyLen: 0.38, bodyRad: 0.095, headRad: 0.085, muzzleLen: 0.05,
+    legLen: 0.135, legRad: 0.028, tailLen: 0.34, eyeColor: 0x5a8f3f,
+    gaitHz: 2.1, context: 'companion', earTuft: true,
+  },
+  'british-shorthair': {
+    // British Shorthair: stocky, round-faced build, dense solid blue-grey coat (no tabby stripes or Siamese
+    // points), copper eyes -- a common registered companion breed chosen for a plain solid coat and compact shape.
+    bodyColor: 0x8a93a0, bellyColor: 0xb7bec8,
+    bodyLen: 0.29, bodyRad: 0.095, headRad: 0.078, muzzleLen: 0.04,
+    legLen: 0.095, legRad: 0.026, tailLen: 0.22, eyeColor: 0xd98a3f,
+    gaitHz: 2.2, context: 'companion',
+  },
 };
 
 export function buildCat(preset = 'shorthair', opts = {}) {
@@ -83,6 +99,12 @@ export function buildCat(preset = 'shorthair', opts = {}) {
     const ear = new THREE.Mesh(new THREE.ConeGeometry(cfg.headRad * 0.42, cfg.headRad * 0.8, 4), earMat);
     ear.position.set(cfg.headRad * 0.9, cfg.headRad * 1.75, side * cfg.headRad * 0.55);
     headPivot.add(ear);
+    if (cfg.earTuft) {
+      // Maine Coon-style ear tuft: a small cone fixed at the ear tip, same material as the coat.
+      const tuft = new THREE.Mesh(new THREE.ConeGeometry(cfg.headRad * 0.16, cfg.headRad * 0.4, 4), bodyMat);
+      tuft.position.y = cfg.headRad * 0.75;
+      ear.add(tuft);
+    }
     return ear;
   });
 

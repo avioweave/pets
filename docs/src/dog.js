@@ -27,6 +27,21 @@ export const DOG_PRESETS = {
     legRad: 0.045, tailLen: 0.32, earStyle: 'erect', tailStyle: 'taper', gaitHz: 1.9,
     context: 'k9', vest: true,
   },
+  labrador: {
+    // Labrador Retriever: sturdy medium-large build, broad "otter" tail, dense short golden coat, classic
+    // all-around companion breed -- the most common AKC-registered breed for years running.
+    bodyColor: 0xd9b873, bellyColor: 0xf0e3c0, bodyLen: 0.52, bodyRad: 0.145,
+    headRad: 0.11, muzzleLen: 0.12, legLen: 0.25, legRad: 0.043, tailLen: 0.3,
+    earStyle: 'floppy', tailStyle: 'taper', gaitHz: 2.0, context: 'companion',
+  },
+  beagle: {
+    // Beagle: small tri-color scent hound, long pendulous ears, white/tan/black saddle pattern, stout build --
+    // one of the most common small-to-medium family companion breeds.
+    bodyColor: 0xe8ded0, bellyColor: 0xf4ecd8, saddleColor: 0x2a2420,
+    bodyLen: 0.34, bodyRad: 0.095, headRad: 0.085, muzzleLen: 0.08, legLen: 0.15,
+    legRad: 0.03, tailLen: 0.2, earStyle: 'floppy', tailStyle: 'taper', gaitHz: 2.3,
+    context: 'companion',
+  },
 };
 
 export function buildDog(preset = 'corgi', opts = {}) {
